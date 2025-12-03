@@ -1,0 +1,4 @@
+2025-02-18 11:30:02 ERROR Unauthorized access user john.peterson@example.com
+2025-02-18 11:31:44 INFO  Customer pasted AWS key: AKIAIOSFODNN7EXAMPLE
+2025-02-18 11:32:01 WARN  Ticket description contains SSN 123-45-6789
+2025-02-18 11:33:20 DEBUG Stripe secret key sk_live_51H8ZK1B2a3b4c5d6...

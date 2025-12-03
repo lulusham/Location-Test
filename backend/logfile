@@ -1,0 +1,15 @@
+2025-12-02 18:58:30.992 PST [9768] LOG:  starting PostgreSQL 15.15 (Homebrew) on aarch64-apple-darwin25.1.0, compiled by Apple clang version 17.0.0 (clang-1700.4.4.1), 64-bit
+2025-12-02 18:58:30.993 PST [9768] LOG:  listening on IPv6 address "::1", port 5432
+2025-12-02 18:58:30.993 PST [9768] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2025-12-02 18:58:30.994 PST [9768] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2025-12-02 18:58:30.996 PST [9771] LOG:  database system was shut down at 2025-12-02 18:58:19 PST
+2025-12-02 18:58:30.997 PST [9768] LOG:  database system is ready to accept connections
+2025-12-02 18:58:49.872 PST [10020] FATAL:  database "tajvia.willis" does not exist
+2025-12-02 19:00:46.565 PST [10068] ERROR:  relation "_prisma_migrations" does not exist at character 126
+2025-12-02 19:00:46.565 PST [10068] STATEMENT:  SELECT "id", "checksum", "finished_at", "migration_name", "logs", "rolled_back_at", "started_at", "applied_steps_count" FROM "_prisma_migrations" ORDER BY "started_at" ASC
+2025-12-02 19:00:46.681 PST [9769] LOG:  checkpoint starting: immediate force wait
+2025-12-02 19:00:46.878 PST [9769] LOG:  checkpoint complete: wrote 1937 buffers (11.8%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.167 s, sync=0.030 s, total=0.197 s; sync files=613, longest=0.002 s, average=0.001 s; distance=13411 kB, estimate=13411 kB
+2025-12-02 19:00:46.971 PST [9769] LOG:  checkpoint starting: immediate force wait
+2025-12-02 19:00:46.973 PST [9769] LOG:  checkpoint complete: wrote 28 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.003 s; sync files=10, longest=0.001 s, average=0.001 s; distance=4420 kB, estimate=12512 kB
+2025-12-02 19:05:46.974 PST [9769] LOG:  checkpoint starting: time
+2025-12-02 19:05:56.785 PST [9769] LOG:  checkpoint complete: wrote 97 buffers (0.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=9.802 s, sync=0.002 s, total=9.811 s; sync files=61, longest=0.001 s, average=0.001 s; distance=362 kB, estimate=11297 kB

@@ -1,0 +1,6 @@
+ticket_id,user_email,title,description,status,priority,created_at
+t001,john.peterson@example.com,Login Failure,"User reports inability to login. Provided last 4 of SSN: 6789",open,high,2025-01-10T10:31:22Z
+t002,camila.silva@example.com,Billing Issue,"Customer provided card number for verification: 4242 4242 4242 4242",closed,medium,2025-01-12T12:00:11Z
+t003,hiroshi.tanaka@example.com,API Key Not Working,"User accidentally pasted AWS secret: AKIAIOSFODNN7EXAMPLE",open,high,2025-01-14T09:11:03Z
+t004,maya.patel@example.com,Account Recovery,"Customer submitted personal phone number and address.",closed,low,2025-01-15T14:54:40Z
+t005,viktor.ivanov@example.com,Data Export Request,"User asked for full data export. Included internal ID: usr-998311",open,medium,2025-01-18T16:23:10Z

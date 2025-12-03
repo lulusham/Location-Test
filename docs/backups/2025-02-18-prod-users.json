@@ -1,0 +1,46 @@
+[
+  {
+    "id": "u001",
+    "fullName": "John Peterson",
+    "email": "john.peterson@example.com",
+    "phone": "555-219-4433",
+    "address": "1893 Market St, San Francisco, CA 94103",
+    "role": "admin",
+    "createdAt": "2024-08-12T09:14:33Z",
+    "lastLogin": "2025-02-15T14:22:09Z",
+    "passwordHash": "$2a$10$yNAxQ2p0mZf1E88Xlo2KjejLvTprbtgXf9NmLXb5Zt2pl3uLw3O6W"
+  },
+  {
+    "id": "u007",
+    "fullName": "Maya Patel",
+    "email": "maya.patel@example.com",
+    "phone": "555-678-1231",
+    "address": "17 Oak Ridge Ct, Dallas, TX 75201",
+    "role": "agent",
+    "createdAt": "2024-09-01T11:30:12Z",
+    "lastLogin": "2025-02-18T08:00:12Z",
+    "passwordHash": "$2a$10$A2lqbcV1zF7sOnFV8xUc2Ow8rYwnx3u8rChEs7wXsZbbpJ5R9h1JG"
+  },
+  {
+    "id": "u012",
+    "fullName": "Hiroshi Tanaka",
+    "email": "hiroshi.tanaka@example.com",
+    "phone": "555-666-4582",
+    "address": "22 Cherry Blossom Way, San Jose, CA 95112",
+    "role": "user",
+    "createdAt": "2024-10-15T17:45:20Z",
+    "lastLogin": "2025-02-16T13:19:34Z",
+    "passwordHash": "$2a$10$u7mVQXbF9S1iYUbl8SR1CuxBvJOeujPiV9xX4sba8MsnC/z6z0q1a"
+  },
+  {
+    "id": "u019",
+    "fullName": "Camila Silva",
+    "email": "camila.silva@example.com",
+    "phone": "555-901-8899",
+    "address": "444 Atlantic Ave, Brooklyn, NY 11217",
+    "role": "user",
+    "createdAt": "2024-12-03T10:20:05Z",
+    "lastLogin": "2025-02-17T12:09:55Z",
+    "passwordHash": "$2a$10$1gRDNX8Sf1IJJ7fIz1rSfOEjE2/KUu1pJk4ggm5uxfPGiFNnP8HjK"
+  }
+]
